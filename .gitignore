@@ -1,0 +1,38 @@
+# Environnement virtuel
+.venv/
+venv/
+env/
+ENV/
+
+# Base de données
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Streamlit
+.streamlit/
+.streamlit_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

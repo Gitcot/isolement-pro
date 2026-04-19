@@ -1,0 +1,182 @@
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                                                                               ║
+║               🚀 ISOLEMENT PRO - Guide Visuel GitHub Setup                     ║
+║                                                                               ║
+║                         Étape par Étape (15 minutes)                          ║
+║                                                                               ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ ÉTAPE 1️⃣ : CRÉER LE REPOSITORY SUR GITHUB.COM (2 min)                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+  1. Ouvrez : https://github.com/new
+  
+  2. Remplissez le formulaire :
+     ┌─────────────────────────────────────────────┐
+     │ Repository name       │ isolement-pro       │
+     │ Description           │ Suite de Maintenance│
+     │                       │ Prédictive          │
+     │ Visibility            │ ● Public  ○ Private │
+     │ Add README            │ ○ No                │
+     │ Add .gitignore        │ ○ No                │
+     │ Choose license        │ MIT License  ▼      │
+     └─────────────────────────────────────────────┘
+  
+  3. Cliquez : [Create repository]
+  
+  ✅ Résultat : Vous obtenez une URL comme :
+     https://github.com/VOTRE_USERNAME/isolement-pro.git
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ ÉTAPE 2️⃣ : INITIALISER GIT LOCALEMENT (2 min)                               │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+  1. Ouvrez PowerShell dans : C:\Users\HP\isolement_pro\
+  
+  2. Exécutez :
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+     PS> git init
+     PS> git config user.email "votre.email@gmail.com"
+     PS> git config user.name "Votre Nom"
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  
+  ✅ Résultat : Repository initialisé et configuré
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ ÉTAPE 3️⃣ : CRÉER LE PREMIER COMMIT (3 min)                                  │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+  1. Exécutez :
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+     PS> git add .
+     PS> git commit -m "feat: Initial commit - Isolement Pro v1.0"
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  
+  ✅ Résultat : Tous les fichiers sont "commitués"
+     
+     .git/ (créé)
+     ├── HEAD
+     ├── config
+     ├── objects/
+     ├── refs/
+     └── ...
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ ÉTAPE 4️⃣ : AJOUTER LE REMOTE GITHUB (2 min)                                │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+  1. Exécutez :
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+     PS> git branch -M main
+     PS> git remote add origin \
+         https://github.com/VOTRE_USERNAME/isolement-pro.git
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  
+  ⚠️  Remplacez : VOTRE_USERNAME par votre nom d'utilisateur GitHub
+  
+  2. Vérifiez :
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+     PS> git remote -v
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  
+  ✅ Résultat :
+     origin  https://github.com/VOTRE_USERNAME/isolement-pro.git (fetch)
+     origin  https://github.com/VOTRE_USERNAME/isolement-pro.git (push)
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ ÉTAPE 5️⃣ : POUSSER LE CODE SUR GITHUB (3 min)                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+  1. Exécutez :
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+     PS> git push -u origin main
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  
+  2. GitHub vous demande l'authentification :
+     Username: Votre username GitHub
+     Password: Votre token d'accès personnel
+             (Créer: https://github.com/settings/tokens)
+  
+  3. Attendez le message :
+     ┌───────────────────────────────────────────────────────────┐
+     │ Counting objects: 15, done.                               │
+     │ Delta compression using up to 8 threads.                  │
+     │ Compressing objects: 100% (12/12), done.                  │
+     │ Writing objects: 100% (15/15), ...                        │
+     │ To https://github.com/.../isolement-pro.git               │
+     │  * [new branch]      main -> main                         │
+     │ Branch 'main' set up to track remote branch 'main' ...    │
+     └───────────────────────────────────────────────────────────┘
+  
+  ✅ Résultat : Code poussé avec succès !
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ ✅ VÉRIFICATION FINALE (1 min)                                               │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+  1. Visitez : https://github.com/VOTRE_USERNAME/isolement-pro
+  
+  2. Vérifiez :
+     ☐ Tous les fichiers sont présents
+     ☐ Le README.md s'affiche
+     ☐ L'onglet "Commits" montre votre premier commit
+     ☐ Code badge : [GitHub] [MIT License] [Python 3.10+]
+  
+  ✅ Bravo ! Votre projet est sur GitHub ! 🎉
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 📝 COMMANDES FUTURES (Modifications)                                        │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+  Après chaque modification :
+  
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PS> git status                  # Voir les changements
+  PS> git add .                   # Ajouter au stage
+  PS> git commit -m "fix: ..."    # Créer un commit
+  PS> git push origin main        # Pousser
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 🆘 DÉPANNAGE                                                                │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+  Problème : "fatal: could not read Username"
+  Solution : Créer un token d'accès personnel
+            → https://github.com/settings/tokens
+            → Générer nouveau token avec scope "repo"
+            → Utiliser le token comme password
+
+  Problème : "fatal: remote origin already exists"
+  Solution : git remote remove origin
+            git remote add origin https://github.com/USER/isolement-pro.git
+
+  Problème : "Permission denied"
+  Solution : Vérifier le token ou configurer SSH keys
+            https://docs.github.com/en/authentication/connecting-to-github-with-ssh
+
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                                                                               ║
+║                        🎉 C'EST TERMINÉ ! 🎉                                  ║
+║                                                                               ║
+║         Vous pouvez maintenant partager votre projet Isolement Pro            ║
+║              via GitHub avec le monde entier !                               ║
+║                                                                               ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+
+📚 Ressources :
+  • GITHUB_SETUP.md    → Guide détaillé complet
+  • GITHUB_QUICK.md    → Commandes rapides à copier-coller
+  • setup-github.ps1   → Script PowerShell interactif
+  • setup-github.bat   → Script batch
